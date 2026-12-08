@@ -1,6 +1,13 @@
+node_modules/
 __pycache__/
-*.pyc
-*.egg-info/
-build/
-dist/
+*.py[cod]
 .venv/
+venv/
+dist/
+build/
+coverage/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.DS_Store
+*.log
